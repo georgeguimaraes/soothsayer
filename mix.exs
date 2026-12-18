@@ -29,7 +29,7 @@ defmodule Soothsayer.MixProject do
 
   defp deps do
     [
-      {:explorer, "~> 0.13.0"},
+      {:explorer, "~> 0.14.0"},
       {:nx, "~> 1.0"},
       {:axon, "~> 0.9.0"},
       {:exla, "~> 1.0"},
