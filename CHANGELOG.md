@@ -1,5 +1,22 @@
 # Changelog
 
+## [1.3.1](https://github.com/georgeguimaraes/soothsayer/compare/v1.3.0...v1.3.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* seed the events test and bump decimal past its advisories ([2b33f97](https://github.com/georgeguimaraes/soothsayer/commit/2b33f974eea3094e160cd1c5b2a8f8a09f000a1e))
+
+
+### Miscellaneous
+
+* **ci:** Publish to Hex with a workload identity instead of an API key ([198a4f8](https://github.com/georgeguimaraes/soothsayer/commit/198a4f816bba6c1b327ad3c4bd1722cba81a9b90))
+* **deps:** Bump all dependencies and move to Nx 1.0 ([cdfb45c](https://github.com/georgeguimaraes/soothsayer/commit/cdfb45c31174729e2c1d4d44c0237a996fa8635d))
+* **deps:** bump amannn/action-semantic-pull-request ([#52](https://github.com/georgeguimaraes/soothsayer/issues/52)) ([dd00783](https://github.com/georgeguimaraes/soothsayer/commit/dd0078356756e718dd59fa7ef76bde0bdc272f46))
+* **deps:** bump georgeguimaraes/workflows/.github/workflows/on-release-published.yml ([#55](https://github.com/georgeguimaraes/soothsayer/issues/55)) ([f65610f](https://github.com/georgeguimaraes/soothsayer/commit/f65610f7925be7103a9dd03dc3c4d06bbe1bb1c7))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#57](https://github.com/georgeguimaraes/soothsayer/issues/57)) ([f167c11](https://github.com/georgeguimaraes/soothsayer/commit/f167c11a835b1bdcebc3b0dd6905f25065457971))
+* **deps:** Update dependencies and build XLA with Clang ([2355fd2](https://github.com/georgeguimaraes/soothsayer/commit/2355fd2b10e99ab0266f03a12d82495bc83347e4))
+
 ## [1.3.0](https://github.com/georgeguimaraes/soothsayer/compare/v1.2.1...v1.3.0) (2026-10-26)
 
 
